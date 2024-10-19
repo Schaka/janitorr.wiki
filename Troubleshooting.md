@@ -1,4 +1,4 @@
-1. Application startup failed
+## 1. Application startup failed
 
 ```
 Failed to bind properties under 'application' to com.github.schaka.janitorr.config.ApplicationProperties:
@@ -13,6 +13,7 @@ Update your application's configuration
 This usually means you haven't mapped your `application.yml` into the container correctly. Refer to the readme.
 Janitorr cannot find a missing property. The reason it's missing is because you were meant to load it in from the config file.
 
+## 2. Run fails during access to Radarr/Sonarr
 
 ```
 feign.RetryableException: cannot retry due to redirection, in streaming mode executing PUT http://localhost:8989/api/v3/series/35
