@@ -16,6 +16,23 @@ A: Leaving Soon works as an offset to deletion times. It determines the time win
 
 A: Janitorr can check a certain directory for available space. It uses Java's API to do this but the result should be similar to any other tool that uses the underlying Linux filesystem(s). In case your media is split across several drives, Janitorr can be pointed to check a specific path to perform this check.
 
+#### Q: I'm having trouble setting up file logging properly. 
+A: If file logging doesn't work as explained in the readme, here are the full properties you may access to configure it. You can change the path yourself.
+
+```
+logging:
+  file:
+    path: "/logs"
+    name: "/logs/janitorr.log"
+  logback:
+    rollingpolicy:
+      max-history: 14
+      max-file-size: 100MB
+      clean-history-on-start: true
+  threshold:
+    file: TRACE
+```
+
 
 **Q: Can you add notifications?**
 
