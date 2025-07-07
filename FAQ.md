@@ -2,6 +2,9 @@
 
 A: You can turn this feature off entirely. Jellyfin doesn't offer collections that are just a list of existing media similar to Plex. This was my "clever" workaround and it does the trick for some people - less so for others.
 
+**Q: Can we have media deletion after it was watched?**
+
+A: No. This goes against what Janitorr intends to do. Jellyfin Media Cleaner plugin exists for cases like that. I also want to make sure Janitorr keeps your media for as long as possible (until your drives are full) and only deletes when absolutely necessary. It makes no sense to delete media that is still in use or was popular enough at one point, that the next user you set up may want to watch it too.
 
 **Q: How is movie/tv show age determined? Why are some movies deleted and others are not?**
 
