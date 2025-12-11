@@ -58,12 +58,8 @@ A: When Janitorr creates this directory, it needs to be told where it finds the 
 
 
 **Q: I want to use environment variables for my secrets, like API keys.**
+
 A: Spring-Boot supports this by default. You can use `${ENV_VARIABLE}` inside your `application.yml` file.
-
-
-**Q: What's a native image?**
-
-A: It's a technology that Oracle's GraalVM supports. It compiles a Java application into a native unix executable without requiring a JVM at runtime. This can speed up the process and use less memory, but you lose all JIT advantages.
 
 
 **Q: Why is there no GUI? Can you add a frontend?**
