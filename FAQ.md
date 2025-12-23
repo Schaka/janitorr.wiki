@@ -64,4 +64,8 @@ A: Spring-Boot supports this by default. You can use `${ENV_VARIABLE}` inside yo
 
 **Q: Why is there no GUI? Can you add a frontend?**
 
-A: You couldn't pay me to do frontend development. It would also require moving from a config file to some sort of persistence on disk for all your configs. I don't think that is the way forward. 
+A: You couldn't pay me to do frontend development. It would also require moving from a config file to some sort of persistence on disk for all your configs. I don't think that is the way forward.
+
+**Q: Can Janitorr handle multiple instances of Sonarr/Radarr?**
+
+A: Not directly. You need to [run another instance of Janitorr](https://github.com/Schaka/janitorr/discussions/154), but you can reference your Jellyseerr instance to not cause any issues.
