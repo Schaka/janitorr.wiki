@@ -45,7 +45,7 @@ A: This is outside the scope of Janitorr. You can set up hooks in the *arrs, sin
 
 **Q: Can I mark media to keep from within Jellyfin?**
 
-A: It's not without major hurdles that I would be able to go through every user's favorites and extract that information, so I have chosen not to support it. 
+A: You can enable keeping items favorited in Jellyfin. However, these will have to be matched to your Sonarr and Radarr entries via available meta data. So while this will likely work in 95% of cases, if you want to reliably save media, please use the tags in the *arrs.
 
 
 **Q: Janitorr claims symlinks are created for Leaving Soon, but I cannot find them.**
